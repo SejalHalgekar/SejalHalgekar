@@ -1,47 +1,45 @@
-# Hi, I'm Sejal Halgekar! 👋
+# Hi, I'm Sejal Halgekar
 
-### Computer Science Engineering Student | Aspiring Software & DevOps Engineer
+I build Software & DevOps Projects | Python, C++, SQL, Docker, Jenkins & Linux | Exploring Cloud, CI/CD and AI
 
-🎓 Pursuing BE in Computer Science and Engineering at KLE Technological University, Dr. M.S. Sheshgiri Campus, Belagavi.
+## About Me
 
-💻 Interested in Software Development, Cloud Computing, DevOps and AI.
+- Computer Science Engineering student at KLE Technological University, Belagavi.
+- Interested in Software Development, DevOps, Cloud Computing and AI.
+- Currently improving my programming, automation and problem-solving skills.
 
-🌱 Currently improving my programming, problem-solving and software development skills.
+## Technical Skills
 
-### 🛠️ Technical Skills
+- **Programming:** C++, Python
+- **Database:** SQL, PostgreSQL
+- **DevOps & Cloud:** Docker, Jenkins, Linux
+- **Tools:** Git, GitHub, VS Code
 
-- **Programming:** C++
-- **Database:** SQL
-- **Tools:** Git, GitHub, VS Code, Docker
-- **DevOps:** Jenkins, Linux, Ansible
-- **Core Subjects:** Computer Networks, Operating Systems
+## Featured Projects
 
-### 🚀 My Projects
+### 1. Smart Farming System
+An AI-powered farming recommendation system for crop, fertilizer, irrigation and weather-based recommendations.
 
-**1. AI Smart Farming Recommendation System**
-- Developed an AI-powered system for crop, fertilizer, irrigation and weather-based recommendations.
-- Implemented Docker, Jenkins CI/CD and AWS EC2 deployment.
+[View Repository](https://github.com/SejalHalgekar/smart-farming) | [Project Website](https://sites.google.com/kletech.ac.in/devops68/home)
 
-[View Project](https://github.com/SejalHalgekar/smart-farming)
-[Project Website](https://sites.google.com/kletech.ac.in/devops68/home)
+### 2. AI News Summarizer Agent with WhatsApp Integration
+An AI agent system that fetches, filters and summarizes news, with automated WhatsApp delivery.
 
-**2. AI News Summarizer Agent with WhatsApp Integration**
-- Built an AI agent system to fetch, filter and summarize news.
-- Integrated automated WhatsApp news delivery.
+[View Repository](https://github.com/SejalHalgekar/ai-news-summarizer-whatsapp)
 
-[View Project](https://github.com/SejalHalgekar/ai-news-summarizer-whatsapp)
+### 3. Smart Food Management System
+A C++ project focused on food management and inventory-related operations.
 
-**3. Smart Food Management System | C++**
-- Developed a food management application for inventory tracking, customer management and food-related operations.
-- Applied Data Structures, Algorithms and Object-Oriented Programming.
+[View Repository](https://github.com/SejalHalgekar/smart-food-management-system)
 
-[View Project](https://github.com/SejalHalgekar/smart-food-management-system)
-
-### 🏆 Achievements
+## Achievements
 
 - TCS TechBytes 2026 Regional Finalist – 3rd Place.
 - Presented research paper at ICIDA 2025.
 
-### 📫 Connect With Me
+## Connect With Me
 
-- GitHub: [SejalHalgekar](https://github.com/SejalHalgekar)
+- **LinkedIn:** [Sejal Halgekar](https://www.linkedin.com/in/sejal-halgekar-bbba73356/)
+- **Email:** [halgekarsejal@gmail.com](mailto:halgekarsejal@gmail.com)
+- **GitHub:** [SejalHalgekar](https://github.com/SejalHalgekar)
+- **Portfolio:** [Visit my Portfolio](https://sites.google.com/kletech.ac.in/devops68/home)
