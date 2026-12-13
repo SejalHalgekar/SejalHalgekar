@@ -1,7 +1,5 @@
 # Hi, I'm Sejal Halgekar
 
-I build Software & DevOps Projects | Python, C++, SQL, Docker, Jenkins & Linux | Exploring Cloud, CI/CD and AI
-
 ## About Me
 
 - Computer Science Engineering student at KLE Technological University, Belagavi.
