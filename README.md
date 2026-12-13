@@ -23,6 +23,7 @@
 - Implemented Docker, Jenkins CI/CD and AWS EC2 deployment.
 
 [View Project](https://github.com/SejalHalgekar/smart-farming)
+[Project Website](https://sites.google.com/kletech.ac.in/devops68/home)
 
 **2. AI News Summarizer Agent with WhatsApp Integration**
 - Built an AI agent system to fetch, filter and summarize news.
