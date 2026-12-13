@@ -9,7 +9,7 @@
 ## Technical Skills
 
 - **Programming:** C++, Python
-- **Database:** SQL, PostgreSQL
+- **Database:** SQL
 - **DevOps & Cloud:** Docker, Jenkins, Linux
 - **Tools:** Git, GitHub, VS Code
 
