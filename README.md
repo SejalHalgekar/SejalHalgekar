@@ -1,17 +1,6 @@
 # Hi, I'm Sejal Halgekar
 
-## About Me
 
-- Computer Science Engineering student at KLE Technological University, Belagavi.
-- Interested in Software Development, DevOps, Cloud Computing and AI.
-- Currently improving my programming, automation and problem-solving skills.
-
-## Technical Skills
-
-- **Programming:** C++, Python
-- **Database:** SQL
-- **DevOps & Cloud:** Docker, Jenkins, Linux
-- **Tools:** Git, GitHub, VS Code
 
 ## Featured Projects
 
